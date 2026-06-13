@@ -132,11 +132,10 @@ public class Main {
 
                     System.out.println("Cat removed.");
                     break;
-                case 4: // Remove Dog
+                case 4:
                     System.out.print("Enter dog name: ");
                     String rd = scanner.nextLine();
 
-                    // remove from pets
                     for (int i=0; i<count; i++) {
                         if (pets[i] instanceof Dog && pets[i].getName().equals(rd)) {
 
